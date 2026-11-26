@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+torch
+torchvision
+mediapipe
+decord
+Pillow
+matplotlib
+threadpoolctl
+opencv-python
